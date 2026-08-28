@@ -3,3 +3,5 @@
 [Active Speaking Detection papers](https://docs.google.com/document/d/1jMe4ghnpVQf8E2QsimcNvTjeNfWNZEgsl34aAF8Q4D8/edit?tab=t.0#heading=h.m1xwja5v8zdu)
 
 [vSLAM papers](https://docs.google.com/document/d/17nQkeQCvwlhYXzacaXMO7zkta5MbbjKeGmqNBTB5kIY/edit?tab=t.0#heading=h.fg4iax12jtot)
+
+[Voice Print papers](https://docs.google.com/document/d/1JSlhn-SmvH9PrRCO7O0qygI7yD12OrHDjCfFbtQ39io/edit?tab=t.0)
